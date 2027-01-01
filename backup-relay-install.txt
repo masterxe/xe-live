@@ -1,0 +1,16 @@
+Backup relay: YouTube live -> Rumble Studio. The stream key is typed at the hidden prompt and never saved.
+
+Windows install:
+winget install -e --id Python.Python.3.13 && winget install -e --id Gyan.FFmpeg && py -m pip install -U yt-dlp
+
+Mac install:
+brew install python ffmpeg yt-dlp
+
+Linux install:
+sudo apt install -y python3 ffmpeg pipx && pipx install yt-dlp && pipx ensurepath
+
+Windows download and run:
+curl.exe -L -o backup-relay.py https://raw.githubusercontent.com/masterxe/xe-live/main/backup-relay.py && py backup-relay.py
+
+Mac or Linux download and run:
+curl -L -o backup-relay.py https://raw.githubusercontent.com/masterxe/xe-live/main/backup-relay.py && python3 backup-relay.py
